@@ -3,7 +3,7 @@
     "target": "ES2021",
     "module": "CommonJS",
     "lib": ["ES2021"],
-    "rootDir": "./",
+    "rootDir": "./src",
     "outDir": "./dist",
     "moduleResolution": "node",
     "ignoreDeprecations": "6.0",
@@ -13,5 +13,6 @@
     "skipLibCheck": true,
     "types": ["node"]
   },
-  "include": ["src", "prisma/seed.ts"]
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
 }
